@@ -9,7 +9,7 @@ Spring Boot backend for a gamified in-memory trading system with JWT authenticat
 
 ## Run
 
-For production-like runs, set `JWT_SECRET` to a base64-encoded HMAC secret. Spring Boot reads OS environment variables automatically; it does not load a `.env` file by default. A `.env.example` file is included as a local setup reference, while real `.env` files are ignored by git.
+For production-like runs, set `JWT_SECRET` to a base64-encoded HMAC secret.
 
 If `JWT_SECRET` is omitted, the app generates an in-memory signing key for local development, and existing tokens become invalid after restart.
 
@@ -58,7 +58,7 @@ Current coverage includes:
 
 ## Documentation
 
-- API contract: `docs/api/api-contract.md`
-- High-level architecture: `docs/architecture/high-level-architecture.md`
-- Sequence diagrams: `docs/architecture/sequence-diagrams.md`
-- Postman collection: `docs/postman/gamified-trading-system.postman_collection.json`
+- API contract: [`docs/api/api-contract.md`](docs/api/api-contract.md)
+- High-level architecture: [`docs/architecture/high-level-architecture.md`](docs/architecture/high-level-architecture.md)
+- Sequence diagrams: [`docs/architecture/sequence-diagrams.md`](docs/architecture/sequence-diagrams.md)
+- Postman collection: [`docs/postman/gamified-trading-system.postman_collection.json`](docs/postman/gamified-trading-system.postman_collection.json)
