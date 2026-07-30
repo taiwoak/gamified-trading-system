@@ -1,0 +1,9 @@
+logging:
+  level:
+    root: INFO
+    com.trading: DEBUG
+
+spring:
+  jackson:
+    serialization:
+      indent-output: true

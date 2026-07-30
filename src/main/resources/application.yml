@@ -1,3 +1,22 @@
 spring:
   application:
     name: gamified-trading-system
+
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.trading: DEBUG
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+jwt:
+  secret: ${JWT_SECRET:0TEMdHsTiJspayB4u63pWujqhBJ9WTBkQzo99Mhc2A0=}
+  expiration: 3600000
