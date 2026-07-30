@@ -1,5 +1,7 @@
 package com.trading.constants;
 
+import java.math.BigDecimal;
+
 public final class ApplicationConstants {
 
     private ApplicationConstants() {

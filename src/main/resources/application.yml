@@ -18,5 +18,5 @@ springdoc:
     path: /swagger-ui.html
 
 jwt:
-  secret: ${JWT_SECRET:0TEMdHsTiJspayB4u63pWujqhBJ9WTBkQzo99Mhc2A0=}
+  secret: ${JWT_SECRET:}
   expiration: 3600000
